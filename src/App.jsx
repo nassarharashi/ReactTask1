@@ -10,6 +10,19 @@ import SearchList from './components/SearchList'
 import AddItemList from './components/AddItemList'
 import DeleteItemList from './components/DeleteItemList'
 import InlineEditList from './components/InlineEditList'
+import TodoList from './components/TodoList'
+import CharacterCounter from './components/CharacterCounter'
+import SimpleForm from './components/SimpleForm'
+import FormValidation from './components/FormValidation'
+import LevelSelect from './components/LevelSelect'
+import TabsComponent from './components/TabsComponent'
+import ModalComponent from './components/ModalComponent'
+import CountdownTimer from './components/CountdownTimer'
+import FetchPosts from './components/FetchPosts'
+import PaginationList from './components/PaginationList'
+import SortableList from './components/SortableList'
+import MemoSearchList from './components/MemoSearchList'
+import ThemeStorageDemo from './components/ThemeStorageDemo'
 
 function ChallengeCard({ title, children }) {
   return (
@@ -24,7 +37,7 @@ function App() {
   return (
     <main className="app-container">
       <header className="app-header">
-        <h1>React Practice Challenges (1-12)</h1>
+        <h1>React Practice Challenges (1-25)</h1>
         <p>All challenges are implemented with functional components and hooks.</p>
       </header>
 
@@ -74,6 +87,58 @@ function App() {
 
       <ChallengeCard title="12. Inline Edit Item">
         <InlineEditList />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 13: Todo List with Checkbox">
+        <TodoList />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 14: Character Counter Input">
+        <CharacterCounter />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 15: Simple Form Submit">
+        <SimpleForm />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 16: Basic Validations">
+        <FormValidation />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 17: Select Dropdown + Result">
+        <LevelSelect />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 18: Tabs Component">
+        <TabsComponent />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 19: Simple Modal">
+        <ModalComponent />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 20: Countdown Timer">
+        <CountdownTimer />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 21: Fetch API Data">
+        <FetchPosts />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 22: Simple Pagination">
+        <PaginationList />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 23: Sorting List">
+        <SortableList />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 24: useMemo Optimization">
+        <MemoSearchList />
+      </ChallengeCard>
+
+      <ChallengeCard title="Challenge 25: Custom Hook useLocalStorage">
+        <ThemeStorageDemo />
       </ChallengeCard>
     </main>
   )
